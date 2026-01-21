@@ -1,0 +1,32 @@
+.transparent-text-area {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-text-fill: white;
+    -fx-font-family: 'Consolas', 'Monospace';
+    -fx-font-size: 12;
+}
+
+.transparent-text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.transparent-text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.transparent-text-area .scroll-pane .content {
+    -fx-background-color: transparent;
+}
+
+.transparent-text-area .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.transparent-text-area .scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 5;
+}
+
+.transparent-text-area .scroll-bar .track {
+    -fx-background-color: transparent;
+}

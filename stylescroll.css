@@ -1,0 +1,112 @@
+.filter-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color:  #554173;
+    -fx-border-radius: 20;
+    -fx-background-radius: 5;
+    -fx-padding: 10;
+}
+
+.filter-scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.filter-scroll-pane .content {
+    -fx-background-color: transparent;
+}
+
+.filter-scroll-pane .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.filter-scroll-pane .scroll-bar .thumb {
+    -fx-background-color: rgba(89, 51, 163, 0.5);
+    -fx-background-radius: 5;
+}
+
+.filter-scroll-pane .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.filter-scroll-pane .scroll-bar .increment-button,
+.filter-scroll-pane .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+
+.filter-scroll-pane .scroll-bar .increment-arrow,
+.filter-scroll-pane .scroll-bar .decrement-arrow {
+    -fx-background-color: #5e00ff;
+}
+
+.filters-container {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+
+.filter-row {
+    -fx-background-color: rgba(44, 62, 80, 0.7);
+    -fx-background-radius: 3;
+    -fx-padding: 5;
+    -fx-spacing: 10;
+}
+
+.filter-checkbox {
+    -fx-text-fill: white;
+    -fx-font-size: 12;
+}
+
+.filter-checkbox .box {
+    -fx-background-color: #2c3e50;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 3;
+}
+
+.filter-checkbox:selected .box {
+    -fx-background-color: #3498db;
+}
+
+.filter-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+.filter-text-field {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+    -fx-border-color: rgba(52, 152, 219, 0.3);
+    -fx-border-radius: 3;
+    -fx-padding: 5;
+    -fx-font-size: 12;
+}
+
+.filter-text-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+.filter-delete-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-background-radius: 3;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.filter-delete-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+.add-filter-button {
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+}
+
+.add-filter-button:hover {
+    -fx-background-color: #27ae60;
+}
